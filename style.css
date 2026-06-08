@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(208, 127, 255);
+    background-image: url(Kuromi_render\ \(1\).png);
+    text-align: center;
+}
+.cartao{
+    width: 50%;
+    background-color: rgba(34, 22, 111, 0.853);
+    margin: auto;
+    border-radius: 100px;
+    border-style: groove;
+}
+img{
+    width: 400px;
+}
+h1,h2,p{
+    color: rgb(255, 255, 255);
+}
